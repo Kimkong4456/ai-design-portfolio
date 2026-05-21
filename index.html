@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="cursor-aura" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="AI Designer Portfolio">
+        <span>AI</span>
+        <span>Designer</span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Archive</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-index" aria-hidden="true">
+          <span>01</span>
+          <span>AI VISUAL ATELIER</span>
+        </div>
+        <div class="hero-copy">
+          <p class="kicker">AI Visual Designer / Product Imaging / Campaign System</p>
+          <h1 id="hero-title">AI 视觉艺术与商业图像策展</h1>
+          <p>
+            将生成式 AI、品牌商品与视觉叙事组合成可传播的图像系统。作品以白色空间、深蓝秩序和展览式观看体验呈现，让商业视觉拥有更接近美术馆的距离感。
+          </p>
+          <div class="hero-actions" aria-label="核心能力">
+            <span>AI Concept</span>
+            <span>Campaign KV</span>
+            <span>Product Storytelling</span>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="精选作品预览">
+          <div class="orbital-label">Selected Work 2026</div>
+          <img src="assets/520得物专供kv__IMG_6262.png" alt="AI 商业视觉作品">
+          <div class="frame-mark mark-a"></div>
+          <div class="frame-mark mark-b"></div>
+        </div>
+        <div class="hero-metrics" aria-label="作品数据">
+          <span><strong>31</strong> Works</span>
+          <span><strong>8</strong> Series</span>
+          <span><strong>AI</strong> Driven</span>
+        </div>
+      </section>
+
+      <section class="overview" id="projects" aria-labelledby="projects-title">
+        <div>
+          <p class="section-label">Project Matrix</p>
+          <h2 id="projects-title">作品如展厅序列展开</h2>
+          <p class="section-copy">按系列浏览不同产品图像语言：每一组作品都被视作一个独立展间，保留主题、色彩与商业目标之间的张力。</p>
+        </div>
+        <div class="project-list" id="projectList"></div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <div>
+            <p class="section-label">Gallery Archive</p>
+            <h2 id="gallery-title">精选图像档案</h2>
+          </div>
+          <div class="filter-bar" id="filterBar" aria-label="作品筛选"></div>
+        </div>
+        <div class="gallery" id="galleryGrid"></div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <p class="section-label">Collaboration</p>
+        <h2 id="contact-title">Available for AI art direction, campaign KV, and premium product storytelling.</h2>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭预览">×</button>
+      <img id="lightboxImage" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
